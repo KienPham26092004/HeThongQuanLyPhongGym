@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="690.0" prefWidth="1005.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CoffeeShopManager.controller.MainController">
+   <children>
+      <VBox prefHeight="690.0" prefWidth="203.0">
+         <children>
+            <Pane prefHeight="112.0" prefWidth="203.0">
+               <children>
+                  <Label layoutX="24.0" layoutY="38.0" text="COFEE &amp; TEA">
+                     <font>
+                        <Font name="System Bold" size="25.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+            <Button fx:id="btnTongQuan" mnemonicParsing="false" onAction="#switchForm" prefHeight="45.0" prefWidth="203.0" text="🏠  Tổng quan" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnNhanVien" mnemonicParsing="false" onAction="#switchForm" prefHeight="41.0" prefWidth="203.0" text="Quản lý nhân viên">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Button>
+            <Label text="Sản phẩm &amp; Danh mục">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Label>
+            <Button fx:id="btnSanPham" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="203.0" text="Quản lý sản phẩm">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnDanhMuc" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="203.0" text="Danh mục sản phẩm">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font></Button>
+            <Label text="Hóa đơn &amp; Chi tiết hóa đơn">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Label>
+            <Button fx:id="btnHoaDon" mnemonicParsing="false" onAction="#switchForm" prefHeight="43.0" prefWidth="203.0" text="Quản lý hóa đơn">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font></Button>
+            <Pane prefHeight="287.0" prefWidth="203.0" />
+            <Button fx:id="btnDangXuat" mnemonicParsing="false" onAction="#logout" prefHeight="43.0" prefWidth="203.0" text="Đăng xuất">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <AnchorPane fx:id="homeForm" layoutX="203.0" prefHeight="690.0" prefWidth="801.0">
+         <children>
+            <VBox fx:id="dashboardView" spacing="25.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <Label alignment="CENTER" prefHeight="54.0" prefWidth="381.0" text="Chào mừng bạn đến với trang chủ !" textAlignment="CENTER">
+                     <font>
+                        <Font name="System Italic" size="24.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="568.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../java/CoffeeShopManager/images/anhtc.jpg" />
+                     </image>
+                  </ImageView>
+               </children>
+            </VBox>
+         </children></AnchorPane>
+   </children>
+</AnchorPane>
